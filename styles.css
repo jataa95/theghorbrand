@@ -654,3 +654,10 @@ html.over-stage .nav { mix-blend-mode: normal; color: #fff; filter: drop-shadow(
   .ml-t { font-size: 26px; line-height: 1.1; }
   .menu-cta { display: none; }
 }
+
+/* ---------- Credit: built by oj.dzn ---------- */
+.ojdzn-credit { display: flex; justify-content: center; align-items: center; gap: .4rem; padding: .9rem 1rem 1rem; background: #0e0d0c; border-top: 1px solid rgba(236,228,214,.08); color: rgba(236,228,214,.55); font-family: inherit; font-size: 13px; line-height: 1; letter-spacing: .02em; position: relative; z-index: 1; }
+.ojdzn-credit a { display: inline-flex; outline: none; -webkit-tap-highlight-color: transparent; transition: opacity .3s; }
+.ojdzn-credit a:hover { opacity: .75; }
+.ojdzn-credit a:focus, .ojdzn-credit a:focus-visible, .ojdzn-credit a:active { outline: none; box-shadow: none; background: none; }
+.ojdzn-credit img { display: block; height: 18px; width: auto; }
